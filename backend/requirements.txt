@@ -1,0 +1,35 @@
+# ==============================================================================
+# Food Verse AI - Backend Python Dependencies
+# Tested compatible with Python 3.14.x (Windows / Linux / macOS)
+# ==============================================================================
+
+# --- Web Framework & ASGI Server ---
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12,<1.0.0
+
+# --- Configuration & Schema Validation ---
+pydantic>=2.10.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# --- Multimodal AI & LLM Reasoning ---
+google-genai>=1.0.0
+
+# --- Computer Vision, Image Preprocessing & Video Frame Extraction ---
+opencv-python-headless>=4.10.0
+pillow>=11.0.0
+numpy>=2.1.0
+
+# --- Audio Metadata & Format Validation ---
+mutagen>=1.47.0
+
+# --- External Nutrition API & HTTP Client ---
+httpx>=0.28.0,<1.0.0
+
+# --- Database & Persistence (SQLite) ---
+sqlalchemy[asyncio]>=2.0.36,<3.0.0
+aiosqlite>=0.20.0,<1.0.0
+
+# --- Testing ---
+pytest>=8.3.0

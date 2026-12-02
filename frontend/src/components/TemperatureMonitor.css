@@ -1,0 +1,512 @@
+.temperature-workspace {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px;
+  box-sizing: border-box;
+  color: #334155;
+  text-align: left;
+}
+
+.temperature-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.temperature-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0d9488;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.temperature-header h1 {
+  margin: 12px 0;
+  color: #172033;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+
+.temperature-header p {
+  max-width: 680px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.temperature-header-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  color: #0d9488;
+  background: #ccfbf1;
+}
+
+.temperature-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 18px;
+  margin-bottom: 24px;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  color: #075985;
+  background: #f0f9ff;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.temperature-notice svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.temperature-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.temperature-stat-card {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.035);
+}
+
+.temperature-stat-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 14px;
+  border-radius: 11px;
+  color: #0f766e;
+  background: #ccfbf1;
+}
+
+.temperature-safe-icon {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.temperature-alert-icon {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.temperature-stat-card > span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.temperature-stat-card > strong {
+  display: block;
+  margin: 5px 0;
+  color: #172033;
+  font-size: 29px;
+  line-height: 1.3;
+}
+
+.temperature-stat-card > small {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.temperature-content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 20px;
+}
+
+.temperature-panel {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+}
+
+.temperature-panel-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.temperature-panel-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  color: #0f766e;
+  background: #ccfbf1;
+}
+
+.temperature-panel-heading h2 {
+  margin: 0 0 4px;
+  color: #172033;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.temperature-panel-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.temperature-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.temperature-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.temperature-field label {
+  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.temperature-field input,
+.temperature-field select,
+.temperature-field textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  outline: none;
+  color: #334155;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.temperature-field input:focus,
+.temperature-field select:focus,
+.temperature-field textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.temperature-field textarea {
+  resize: vertical;
+}
+
+.temperature-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  color: #0d9488;
+}
+
+.temperature-input-wrapper:focus-within {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.temperature-input-wrapper input {
+  flex: 1;
+  padding: 12px 0;
+  border: 0;
+  box-shadow: none !important;
+}
+
+.temperature-input-wrapper span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.temperature-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 10px;
+  color: #fff;
+  background: #0f766e;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.temperature-submit:hover:not(:disabled) {
+  background: #115e59;
+  transform: translateY(-1px);
+}
+
+.temperature-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.temperature-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 11px 12px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.temperature-message svg {
+  flex-shrink: 0;
+}
+
+.temperature-error {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.temperature-success {
+  color: #166534;
+  background: #f0fdf4;
+}
+
+.temperature-refresh {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  margin-left: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #64748b;
+  background: #fff;
+  cursor: pointer;
+}
+
+.temperature-refresh:hover {
+  color: #0f766e;
+  background: #f0fdfa;
+}
+
+.temperature-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.temperature-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  gap: 12px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.temperature-empty-state h3 {
+  margin: 0;
+  color: #334155;
+  font-size: 15px;
+}
+
+.temperature-empty-state p {
+  max-width: 260px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.temperature-record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 650px;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+
+.temperature-record {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.temperature-record-indicator {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+}
+
+.temperature-record-indicator.is-safe {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.temperature-record-indicator.is-alert {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.temperature-record-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.temperature-record-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.temperature-record-top > strong {
+  overflow-wrap: anywhere;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.temperature-status {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.status-safe {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.status-alert {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.temperature-record-reading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 9px;
+  color: #0f766e;
+}
+
+.temperature-record-reading strong {
+  font-size: 14px;
+}
+
+.temperature-record-reading span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.temperature-threshold {
+  margin-top: 7px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.temperature-record-meta,
+.temperature-record-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.temperature-record-notes {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.temperature-spin {
+  animation: temperature-spin 1s linear infinite;
+}
+
+@keyframes temperature-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1000px) {
+  .temperature-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .temperature-workspace {
+    padding: 18px 12px;
+  }
+
+  .temperature-header-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 15px;
+  }
+
+  .temperature-stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .temperature-stat-card {
+    padding: 15px;
+  }
+
+  .temperature-stat-icon {
+    margin-bottom: 9px;
+  }
+
+  .temperature-panel {
+    padding: 16px;
+  }
+
+  .temperature-record {
+    padding: 12px;
+  }
+}

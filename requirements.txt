@@ -1,0 +1,2 @@
+# Root pointer to backend dependencies so pip works from either project root or backend/
+-r backend/requirements.txt
